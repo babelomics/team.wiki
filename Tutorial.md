@@ -11,7 +11,7 @@ The **input** is a **VCF file**: individual VCF file for only one sample or mult
 ###
 
 
-### How does BiERapp work?:
+### How does Team work?:
    - After uploading VCF file, BiERapp detects variants for all samples.
    - Initial results show the whole set of variants. This is a general first view of detected variants. Next step for  each user is defining his own strategy of filtering according to his interests.
 
@@ -23,23 +23,7 @@ There are several filters to define the best strategy of variant selection. It i
 
 ### **Team** outputs:
    - **Summary**.
-     - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, transitions, transversions, % PASS, Ti/Tv Ratio and average quality.
-     - _Graphical representation_ for different [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
-
-![summary](images/summary.png)
-   - **Variants and effects**. Detected variants and its effects for all samples. 
-     - _Variant information_. BiERApp shows detailed information for each variant: controls [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency), SNP id, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html),....   
-Clicking  drop down buttons, it is possible order this information for any of this variables and adding  information for new variables. 
-![variant info](images/variant_info.png)
-     - _Effect information_ for each variant:
-![effect info](images/variant_effect.png)
-   - **Genome viewer**. Selected variants can be visualized from our genome browser:
-
+     - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, 
 ![genome viewer](images/genome_viewer.png)
 
-### **Creating an account**
-In addition to run occasional sessions you can have an account in BiERapp. It is free. Once your account is created you can log in into a private session. All the jobs you run will be saved there and will appear in the next session.
 
-To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields:  
-
-![registering](images/registering.png)
