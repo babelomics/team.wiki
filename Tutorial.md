@@ -13,6 +13,9 @@ This section explains how to use  main tasks for **Team**:
 
 
 ### How does Team work?:
+1. Uploading VCF file and select gene panel. 
+2. 
+
    - After uploading VCF file, BiERapp detects variants for all samples.
    - Initial results show the whole set of variants. This is a general first view of detected variants. Next step for  each user is defining his own strategy of filtering according to his interests.
 
