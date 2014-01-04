@@ -8,8 +8,8 @@ This section explains how to use  main tasks for **Team**:
 ![functionality](images/funcionality.png)
 
 ### **Team** inputs:
-   *The **input** is a individual **VCF file**. [More information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
-   *Optionally you can add your own **gene panel**.
+   - The input is a individual **VCF file**. [More information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
+   - Optionally you can add your own **gene panel**.
 
 
 ### How does Team work?:
