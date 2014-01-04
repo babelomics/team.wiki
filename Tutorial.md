@@ -14,12 +14,9 @@ This section explains how to use  main tasks for **Team**:
 
 ### How does Team work?:
 1. Uploading VCF file and select gene panel. 
-2. Running and we can visualize results:
-
-
-
+2. Running and we can visualize results: delet
 
 ### Team Outputs:
-   - **Summary**.
-     - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, 
-![genome viewer](images/genome_viewer.png)
+    - Variants in the primary diagnosis.
+    - Variants in the second diagnosis.
+    - Other deleterious variants.
