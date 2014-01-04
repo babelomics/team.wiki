@@ -1,8 +1,10 @@
 This section explains how to use  main tasks for **Team**:
 
 ### **User interface functionality**
-On the top of home page, there are two information options about **Team**: _documentation_ and _tutorial_.  
-After uploading data and selecting a gene panel, logging in, job names can be visualized on the right of main page and clicking each of them, it is possible to know its variant results.
+  - On the top of home page, there are two information options about BiERapp: _documentation_ and _tutorial_.  
+  - From **Search** you can upload your VCF file and select/configure your gene panel.
+  - On the bottom of the page, results are visualized in different spaces regarding to the kind of diagnosis.
+  - It is possible to manage your own gene panel from **Settings**.
 
 ![functionality](images/funcionality.png)
 
@@ -25,5 +27,4 @@ There are several filters to define the best strategy of variant selection. It i
    - **Summary**.
      - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, 
 ![genome viewer](images/genome_viewer.png)
-
 
