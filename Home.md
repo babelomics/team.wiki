@@ -1,1 +1,1 @@
-Welcome to the team wiki!
+Welcome to the **Team** wiki!
