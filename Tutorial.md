@@ -3,7 +3,7 @@ This section explains how to use  main tasks for **Team**:
 ### **User interface functionality**
   - On the top of home page, there are two information options about BiERapp: **documentation** and **tutorial**.  
   - From **Search** you can upload your [VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file and select gene panel. It is possible to manage your own gene panel from **Settings**.
-  - On the bottom of the page, results are visualized in different spaces according to the kind of diagnosis.
+  - On the bottom of the page, results are visualized in different spaces according to the kind of diagnosis (variants in the primary diagnosis, second diagnosis or other deleterious variants).
  
 ![functionality](images/funcionality.png)
 
