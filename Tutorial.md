@@ -7,7 +7,7 @@ This section explains how to use  main tasks for **Team**:
  
 ![functionality](images/funcionality.png)
 
-### **Team** inputs:
+### Inputs:
    - The input is a individual **VCF file**. [More information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
    - Optionally you can add your own **gene panel**.
 
@@ -17,7 +17,7 @@ This section explains how to use  main tasks for **Team**:
    - Initial results show the whole set of variants. This is a general first view of detected variants. Next step for  each user is defining his own strategy of filtering according to his interests.
 
 
-### **Team** outputs:
+### Outputs:
    - **Summary**.
      - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, 
 ![genome viewer](images/genome_viewer.png)
