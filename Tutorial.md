@@ -15,9 +15,9 @@ This section explains how to use  main tasks for **Team**:
 ### How does Team work?:
 1. Uploading VCF file and select gene panel. 
 2. Running and results are showed by level of diagnosis:
- - Variants in the primary diagnosis.
- - Variants in the second diagnosis.
- - Other deleterious variants.
+ - Variants in the _primary diagnosis_.
+ - Variants in the _second diagnosis_.
+ - _Other deleterious variants_.
 
 ### Team Outputs:
 For selected diseases, Team shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/)...   
