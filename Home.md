@@ -2,13 +2,17 @@ Welcome to the **TEAM** wiki!
 
 **TEAM** (Targeted Enrichment Analysis and Management) is  an open web-based tool for the design and management of panels of genes for targeted enrichment and massive sequencing for diagnostic applications.
 
+TEAM is a web application based on HTML5 and javascript. The tool is developed in javascript with the Ext JS framework. The Front-end has been developed using the Bootstrap framework. The entire application runs locally. The system uses HTML5 local storage and no data is sent to the server. Only the information on the panels, genes and disease variants are obtained from the web services of CellBase (http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview), which collects data from HGMD-public, HUMSAVAR, ClinVar and COSMIC databases.
+
+TEAM represents a new philosophy in which remote highly efficient database query systems move the information to the local genomic data rather than the opposite as many other programs do. 
+
 
 
 
 ## Goals
 TEAM has been designed with these goals in mind:
-* This tool is written in Javascript using the new HTML5 standards and runs in modern web browsers
-* The genomic data (in standard VCF format) are analysed locally in the user’s computer that request relevant information on disease-related mutations and variant potential pathogenicity to the remote database CellBase (published previously in NAR). It is important noticing that by keeping patient’s genomic data local TEAM avoids any type of privacy or confidentiality issue. 
+* This tool is _written in Javascript using the new HTML5 standards and runs in modern web browsers_.
+* The genomic data (in standard VCF format) are analysed locally in the user’s computer that request relevant information on disease-related mutations and variant potential pathogenicity to the remote database CellBase (published previously in NAR). It is important noticing that by _keeping patient’s genomic data local TEAM avoids any type of privacy or confidentiality issue_. 
 
 ## Why TEAM
 Despite the increasing use of panels of genes for diagnostic purposes the analysis of results must be carried out with general purpose programs distributed with the instruments. To our knowledge there are no open bioinformatic tools specifically designed for this purpose available. 
@@ -22,4 +26,4 @@ Variant detection in a gene panel can help to diagnose different diseases.
 In the [Tutorial](wiki/tutorial) you will learn how to use TEAM web application. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Team inputs and outputs.
-* Management gene panel.
+* Management gene panels.
