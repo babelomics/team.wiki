@@ -5,7 +5,7 @@ This section explains how to use  main tasks for **Team**:
   - From **Search** you can upload your [VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file and select gene panel. It is possible to manage your own gene panel  from **Settings**.
   - On the bottom of the page, results are visualized in different spaces according to the kind of diagnosis (variants in the primary diagnosis, second diagnosis or other deleterious variants).
  
-![team_functionality](images/team_funcionality.png)
+![team_functionalities](images/team_funcionalities.png)
 
 ### Team Inputs:
 1. The input is a individual **VCF file**. [Detailed information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
