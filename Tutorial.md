@@ -18,7 +18,9 @@ This section explains how to use  main tasks for **TEAM**:
 ![team_settings2](images/team_settings2.png)
 
 ####How to define a gene panel?
-The definition is based on disease terms obtained from different databases (HGMD-public, HUMSAVAR, ClinVar and COSMIC). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed. Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. There are cases in which the primary diagnostic could be mistaken for another alternative diseases (e.g. in the case of inherited retinal dystrophies or in some inherited deafness, etc.) Therefore, a second diagnostic option can be defined, if necessary, by simply selecting alternative disease terms. Then, the mutations corresponding to these terms found within the genes initially selected for the panel are automatically collected. 
+The definition is based on disease terms obtained from different databases (HGMD-public, HUMSAVAR, ClinVar and COSMIC). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed.
+
+Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
 
 ### How does TEAM work?:
