@@ -10,19 +10,15 @@ This section explains how to use  main tasks for **TEAM**:
 ### TEAM Inputs:
 1. Standard **VCF file**. [Detailed information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
 2. **Gene panel**. Several options:
-   - From **Settings** you can custom a gene panel selecting diseases and genes of interest. It is possible to differentiate diseases for a primary or secondary diagnosis.
-   - Also you can import your specific panel and work with it from TEAM.
+   - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to differentiate diseases for a primary or secondary diagnosis.
+   - Also you can _import_ your specific panel and work with it from TEAM.
 
 ![team_settings1](images/team_settings1.png)
 
 ![team_settings2](images/team_settings2.png)
 
-
-
-
-
-
-TEAM allows users to define their own panels of genes. The definition is based on disease terms obtained from different databases (HGMD-public, HUMSAVAR, ClinVar and COSMIC). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed. Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. There are cases in which the primary diagnostic could be mistaken for another alternative diseases (e.g. in the case of inherited retinal dystrophies or in some inherited deafness, etc.) Therefore, a second diagnostic option can be defined, if necessary, by simply selecting alternative disease terms. Then, the mutations corresponding to these terms found within the genes initially selected for the panel are automatically collected. 
+##How to define a gene panel?
+The definition is based on disease terms obtained from different databases (HGMD-public, HUMSAVAR, ClinVar and COSMIC). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed. Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. There are cases in which the primary diagnostic could be mistaken for another alternative diseases (e.g. in the case of inherited retinal dystrophies or in some inherited deafness, etc.) Therefore, a second diagnostic option can be defined, if necessary, by simply selecting alternative disease terms. Then, the mutations corresponding to these terms found within the genes initially selected for the panel are automatically collected. 
 
 
 ### How does TEAM work?:
