@@ -19,7 +19,7 @@ Despite the increasing use of panels of genes for diagnostic purposes the analys
 
 TEAM offers an intuitive and easy-to-use environment for the definition of gene panels and the processing and analysis of targeted enrichment sequencing data.
 
-Variant detection in a gene panel can help to diagnose different diseases.
+Variant detection in gene panels can help to diagnose different diseases.
 
 
 ## Tutorial
