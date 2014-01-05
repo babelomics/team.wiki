@@ -2,7 +2,7 @@ Welcome to the **TEAM** wiki!
 
 **TEAM** (Targeted Enrichment Analysis and Management) is  an open web-based tool for the design and management of panels of genes for targeted enrichment and massive sequencing for diagnostic applications.
 
-TEAM is a web application based on HTML5 and javascript. The tool is developed in javascript with the Ext JS framework. The Front-end has been developed using the Bootstrap framework. The entire application runs locally. The system uses HTML5 local storage and no data is sent to the server. Only the information on the panels, genes and disease variants are obtained from the web services of CellBase (http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview), which collects data from HGMD-public, HUMSAVAR, ClinVar and COSMIC databases.
+TEAM is a web application based on HTML5 and javascript. The tool is developed in javascript with the Ext JS framework. The Front-end has been developed using the Bootstrap framework. The entire application runs locally. The system uses HTML5 local storage and no data is sent to the server. Only the information on the panels, genes and disease variants are obtained from the web services of  [CellBase ](http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview), which collects data from [HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) databases.
 
 TEAM represents a new philosophy in which remote highly efficient database query systems move the information to the local genomic data rather than the opposite as many other programs do. 
 
