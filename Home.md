@@ -12,7 +12,7 @@ TEAM represents a new philosophy in which remote highly efficient database query
 ## Goals
 TEAM has been designed with these goals in mind:
 * This tool is _written in Javascript using the new HTML5 standards and runs in modern web browsers_.
-* The genomic data (in standard VCF format) are analysed locally in the user’s computer that request relevant information on disease-related mutations and variant potential pathogenicity to the remote database CellBase (published previously in NAR). It is important noticing that by _keeping patient’s genomic data local TEAM avoids any type of privacy or confidentiality issue_. 
+* The genomic data (in standard VCF format) are analysed locally in the user’s computer that request relevant information on disease-related mutations and variant potential pathogenicity to the remote database [CellBase ](http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview) (published previously in NAR). It is important noticing that by _keeping patient’s genomic data local TEAM avoids any type of privacy or confidentiality issue_. 
 
 ## Why TEAM
 Despite the increasing use of panels of genes for diagnostic purposes the analysis of results must be carried out with general purpose programs distributed with the instruments. To our knowledge there are no open bioinformatic tools specifically designed for this purpose available. 
