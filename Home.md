@@ -2,7 +2,7 @@ Welcome to the **TEAM** wiki!
 
 **TEAM** (Targeted Enrichment Analysis and Management) is  an open web-based tool for the design and management of panels of genes for targeted enrichment and massive sequencing for diagnostic applications.
 
-Despite the increasing use of panels of genes for diagnostic purposes the analysis of results must be carried out with general purpose programs distributed with the instruments. To our knowledge there are no open bioinformatic tools specifically designed for this purpose available. 
+
 
 
 ## Goals
