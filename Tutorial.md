@@ -21,4 +21,5 @@ This section explains how to use  main tasks for **Team**:
 
 ### Team Outputs:
 For selected diseases, Team shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/)...   
+
 Clicking  drop down buttons, it is possible order this information for any of this variables and adding  information for new variables. 
