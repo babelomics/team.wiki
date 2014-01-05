@@ -37,3 +37,9 @@ For selected diseases, Team shows detailed information for each variant: chromos
 Clicking  drop down buttons, it is possible order this information for any of these variables and adding  information for new variables. 
 
 ![team_variables](images/team_variables.png)
+
+
+### Examples
+We have prepared several examples with eye diseases: Usher, Retinitis Pigmentosa ...
+
+To try these examples, you can download VCF file and start the analysis:  upload VCF file, select or define your gene panel and run. 
