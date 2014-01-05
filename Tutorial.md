@@ -11,7 +11,6 @@ This section explains how to use  main tasks for **Team**:
    - The input is a individual **VCF file**. [Detailed information about VCF (Variant Calling Format).](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
    - Optionally you can add your own **gene panel**.
 
-![team_inputs](images/team_inputs.png)
 
 ### How does Team work?:
 1. Uploading VCF file and select gene panel. 
@@ -22,6 +21,8 @@ This section explains how to use  main tasks for **Team**:
 
 ### Team Outputs:
 For selected diseases, Team shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/)...   
+
+![team_outputs](images/team_outputs.png)
 
 Clicking  drop down buttons, it is possible order this information for any of these variables and adding  information for new variables. 
 
