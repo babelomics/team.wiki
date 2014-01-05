@@ -6,8 +6,8 @@ Despite the increasing use of panels of genes for diagnostic purposes the analys
 
 
 ## Goals
-* TEAM has been designed with these goals in mind:
-* TEAM is written in Javascript using the new HTML5 standards and runs in modern web browsers
+TEAM has been designed with these goals in mind:
+* This tool is written in Javascript using the new HTML5 standards and runs in modern web browsers
 * The genomic data (in standard VCF format) are analysed locally in the user’s computer that request relevant information on disease-related mutations and variant potential pathogenicity to the remote database CellBase (published previously in NAR). It is important noticing that by keeping patient’s genomic data local TEAM avoids any type of privacy or confidentiality issue. 
 
 ## Why TEAM
