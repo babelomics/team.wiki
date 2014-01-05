@@ -22,4 +22,4 @@ Variant detection in a gene panel can help to diagnose different diseases.
 In the [Tutorial](wiki/tutorial) you will learn how to use TEAM web application. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Team inputs and outputs.
-* Managing gene panels
+* Management gene panel.
