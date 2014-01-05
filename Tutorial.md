@@ -14,7 +14,10 @@ This section explains how to use  main tasks for **Team**:
 
 ### How does Team work?:
 1. Uploading VCF file and select gene panel. 
-2. Running and we can visualize results: delet
+2. Running and results are showed by level of diagnosis:
+ - Variants in the primary diagnosis.
+ - Variants in the second diagnosis.
+ - Other deleterious variants.
 
 ### Team Outputs:
     - Variants in the primary diagnosis.
