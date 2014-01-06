@@ -9,7 +9,7 @@ This section explains how to use  main tasks for **TEAM**:
 
 ### TEAM Inputs:
 1. Standard **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file**. 
-2. **Gene panel**. Several options:
+2. **Gene panel**. Several options to get this input:
    - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to differentiate diseases for a primary or secondary diagnosis.
    - Also you can _import_ your specific panel and work with it from TEAM.
 
