@@ -45,5 +45,5 @@ We have prepared several examples with eye diseases: Usher, Retinitis Pigmentosa
 
 To try these examples, you can download VCF file and start the analysis: 
 
-1.  Upload VCF file
+1.  Upload VCF file.
 2.  Select or define your gene panel and run. 
