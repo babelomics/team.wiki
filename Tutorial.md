@@ -8,7 +8,7 @@ This section explains how to use  main tasks for **TEAM**:
 ![team_functionalities](images/team_funcionalities.png)
 
 ### TEAM Inputs:
-1. Standard **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file. file**. 
+1. Standard **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file**. 
 2. **Gene panel**. Several options:
    - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to differentiate diseases for a primary or secondary diagnosis.
    - Also you can _import_ your specific panel and work with it from TEAM.
@@ -31,7 +31,7 @@ The program uses the conventional SHIFT, PolyPhen and conservation indexes to se
 
 
 ### TEAM Outputs:
-For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/)...   
+For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)...   
 
 ![team_outputs](images/team_outputs.png)
 
