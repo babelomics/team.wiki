@@ -4,6 +4,7 @@ Welcome to the **TEAM** wiki!
 
 TEAM allows users to define their own panels of genes. The definition is based on disease terms obtained from different databases 
 ([HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed. Thus, when a VCF file is uploaded in the systems, TEAM searches  for known diagnostic mutation(s).
+Looking for known diagnostic variants in the known disease genes optimize the resources in a clinic context while drastically reduces the risk of unsolicited findings. 
 
 TEAM is a web application based on HTML5 and javascript. The tool is developed in javascript with the Ext JS framework. The Front-end has been developed using the Bootstrap framework. The entire application runs locally. The system uses HTML5 local storage and no data is sent to the server. Only the information on the panels, genes and disease variants are obtained from the web services of  [CellBase ](http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview).
 
