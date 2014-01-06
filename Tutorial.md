@@ -18,7 +18,7 @@ This section explains how to use  main tasks for **TEAM**:
 ![team_settings2](images/team_settings2.png)
 
 ####How to define a gene panel?
-The definition is based on disease terms obtained from different databases (HGMD-public, HUMSAVAR, ClinVar and COSMIC). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed.
+The definition is based on disease terms obtained from different databases ([HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed.
 
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
