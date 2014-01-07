@@ -15,14 +15,13 @@ This section explains how to use  main tasks for **TEAM**:
 
 ![team_settings1](images/team_settings1.png)
 
-![team_settings2](images/team_settings2.png)
 
 ####How to define a gene panel?
 The definition is based on disease terms obtained from different databases ([HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and new genes can be added or undesired genes removed.
 
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
-
+![team_settings2](images/team_settings2.png)
 ### How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported. If not, TEAM uses the second list of alternative diagnostic mutations (if provided). In the case of a second negative result then TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
