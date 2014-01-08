@@ -42,7 +42,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ### Examples
 We have prepared three  examples with eye diseases: Usher, Retinitis Pigmentosa ...
 
-To try these examples, you can download VCF files (zip) from _Example data_ and start the analysis: 
+To try these examples, you can download VCF files (zip) from **Example data** and start the analysis: 
 
 1.  Upload a VCF file.
 2.  Select or define your gene panel and run the analysis. 
