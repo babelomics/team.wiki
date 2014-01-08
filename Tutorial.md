@@ -22,6 +22,9 @@ The definition is based on disease terms obtained from different databases ([HGM
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
 ![team_settings2](images/team_settings2.png)
+
+After defining a new gene panel, we can select it in **Search / Panel** (after reloading the tool page).
+
 ### How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported. If not, TEAM uses the second list of alternative diagnostic mutations (if provided). In the case of a second negative result then TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
