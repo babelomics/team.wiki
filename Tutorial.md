@@ -5,7 +5,7 @@ This section explains how to use  main tasks for **TEAM**:
 ### **User interface functionality**
   - On the top of home page, there are two information options about TEAM: **documentation** and **tutorial**.  
   - From **Search** you can select **gene panel** and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from **Show Panels**.
-  - On the bottom of the page, results are visualized in different spaces according to the kind of diagnosis (variants in the primary diagnosis, second diagnosis or other deleterious variants).
+  - On the bottom of the page, results are visualized in two different spaces: variants related to _diagnosis_ or _secondary findings_.
  
 ![team_functionalities](images/team_funcionalities.png)
 
