@@ -45,7 +45,9 @@ After dragging selected diseases to **Primary disease**, we will get a group of 
 ![team_blank](images/team_blank.png)
 
 ####B.2. How to add mutations?
+After clicking **Add mutation** button, it appears [GenomeMaps] (http://genomemaps.org/). From this genome browser we can put the genomic position of the mutation to verify it. Other option is  searching the gene of interest to find the mutation.  We have to put a name of disease for this mutation and **adding mutation**. 
 
+These added mutation will be evaluated in VCF files. 
 
 ![team_panel4](images/team_panel4.png)
 
