@@ -35,6 +35,8 @@ After selecting **New Panel** we can get variants from several sources: diseases
 
 ![team_panel2](images/team_panel2.png)
 
+![team_blank](images/team_blank.png)
+
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
 After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
  
