@@ -1,6 +1,6 @@
 This section explains how to use  main tasks for **TEAM**:
 
-***
+
 
 ### **User interface functionality**
   - On the top of home page, there are two information options about TEAM: **documentation** and **tutorial**.  
@@ -57,11 +57,11 @@ TEAM will show:
 * **Primary diagnostic**: known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected.
 * **Deleterious variants**: other deleterious mutations with a different phenotype.
 
-**Primay diagnostic**:
+## **Primay diagnostic**:
 
 ![team_variables](images/team_variables.png)
 
-**Deleterious variants**:
+## **Deleterious variants**:
 
 ![team_variables](images/team_variables.png)
 
