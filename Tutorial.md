@@ -81,11 +81,12 @@ After filling several fields we are obtaining the **final report**:
 
 ![team_report1](images/team_report1.png)
 
+This is the HTML format for the report, including selected variants:
+
 
 ![team_report2](images/team_report2.png)
 
 
-This is the format for the report including selected variants:
 
 
 ![team_blank](images/team_blank.png)
