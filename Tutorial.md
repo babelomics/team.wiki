@@ -3,8 +3,8 @@ This section explains how to use  main tasks for **TEAM**:
 
 
 ### **A. User interface functionality**
-  - On the top of home page, there are two information options about TEAM: **documentation** and **tutorial**.  
-  - From **Search** you can select **Panel** and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from **Show Panels**.
+  - On the top of home page, there are two information options about TEAM: _documentation_ and _tutorial_.  
+  - From _Search_ you can select _Panel_ and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from _Show Panels_.
   - On the bottom of the page, results are visualized in two different spaces: _Diagnostic_ or _Secondary findings_.
  
 ![team_functionalities](images/team_funcionalities.png)
@@ -27,25 +27,25 @@ The definition is based on disease terms obtained from different databases ([HGM
 
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
-From **Panels** windows we can manage panels:
+From _Panels_ windows we can manage panels:
  
 ![team_panel1](images/team_panel1.png)
 
-After selecting **New Panel** we can get variants from several sources: diseases, genes of interest or specific mutations:
+After selecting _New Panel_ we can get variants from several sources: diseases, genes of interest or specific mutations:
 
 ![team_panel2](images/team_panel2.png)
 
 ![team_blank](images/team_blank.png)
 
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
-After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
+After dragging selected diseases to _Primary disease_, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
  
 ![team_panel3](images/team_panel3.png)
 
 ![team_blank](images/team_blank.png)
 
 ####B.2. How to add mutations?
-After clicking **Add mutation** button, it appears [GenomeMaps] (http://genomemaps.org/). From this genome browser we can put the genomic position of the mutation to verify it. Other option is  searching the gene of interest to find the mutation.  We have to put a name of disease for this mutation and **adding mutation**. 
+After clicking _Add mutation_ button, it appears [GenomeMaps] (http://genomemaps.org/). From this genome browser we can put the genomic position of the mutation to verify it. Other option is  searching the gene of interest to find the mutation.  We have to put a name of disease for this mutation and _Add mutation_. 
 
 These added mutation will be evaluated in VCF files. 
 
@@ -56,7 +56,7 @@ These added mutation will be evaluated in VCF files.
 ![team_blank](images/team_blank.png)
 
 ### C. How does TEAM work?:
-When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in **Diagnostic**. In **Secondary findings**, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
+When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in _Diagnostic_. In _Secondary findings_, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
@@ -76,7 +76,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 
 ####Generating report:
 
-TEAM results can be sent to a HTML report by clicking **Generate report** button.
+TEAM results can be sent to a HTML report by clicking _Generate report_ button.
 
 After filling several fields we are obtaining the **final report**:
 
@@ -100,8 +100,8 @@ We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ..
 
 To try these examples, you should  download  the folder **Example data**. After unzipping it, you can select one of these VCF files  and start the analysis: 
 
-1.  Upload a VCF file from **Search/VCF file**. For instance: **patient1_R.VCF**.
-2.  Select **Panel Retinitis Pigmentosa** from **Search/Panel**. 
+1.  Upload a VCF file from _Search/VCF file_. For instance: **patient1_R.VCF**.
+2.  Select **Panel Retinitis Pigmentosa** _from Search/Panel_. 
 3.  Run the analysis.
 
 TEAM will show:
