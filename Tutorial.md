@@ -18,25 +18,36 @@ This section explains how to use  main tasks for **TEAM**:
    - Users can _custom_ a gene panel selecting one or more diseases as primary diagnosis (automatically the panel will get genes associated to these diseases), other genes of interest and specific mutations. 
    - Also you can _import_ your specific panel and work with it from TEAM ([JSON format](http://www.json.org/) is used to save and import panel of genes).
 
-![team_panel1](images/team_panel1.png)
 
+![team_blank](images/team_blank.png)
 
 ####How to define a gene panel?
-The definition is based on disease terms obtained from different databases ([HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and **new genes can be added or undesired genes removed**. Also is possible to **add  mutations**.   
+
+The definition is based on disease terms obtained from different databases ([HGMD-public](http://www.hgmd.org/), [HUMSAVAR](http://www.uniprot.org/docs/humsavar), [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) and [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)). Each disease term has the corresponding disease genes associated. The panels so defined are configurable, and **new genes can be added or undesired genes removed**. Also is possible to **add specific mutations**.   
 
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
+From **Panels** windows we can manage panels:
+ 
+![team_panel1](images/team_panel1.png)
+
+After selecting **New Panel** we can get variants from several sources: diseases, genes of interest or specific mutations:
+
 ![team_panel2](images/team_panel2.png)
 
-#####More details about defining gene panel:#####
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
 After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
  
 ![team_panel3](images/team_panel3.png)
 
 
+####How to add mutations?
 
 
+![team_panel4](images/team_panel4.png)
+
+
+![team_panel5](images/team_panel5.png)
 
 ![team_blank](images/team_blank.png)
 
@@ -93,4 +104,3 @@ TEAM will show:
 **Secondary findings**:
 
 ![team_example2](images/team_example2.png)
-
