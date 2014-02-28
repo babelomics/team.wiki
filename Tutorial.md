@@ -30,7 +30,7 @@ Once the panel is configured, the program collects from the databases all the kn
 
 #####More details about defining gene panel:#####
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
-After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also 
+After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to set pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html) and [SIFT](http://sift.jcvi.org/).
  
 ![team_panel2](images/team_panel2.png)
 
@@ -43,7 +43,7 @@ After dragging selected diseases to **Primary disease**, we will get a group of 
 ### C. How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in **Diagnostic**. In **Secondary findings**, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
-The program uses the conventional SHIFT, PolyPhen and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
+The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 
 ![team_blank](images/team_blank.png)
