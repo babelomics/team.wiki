@@ -4,7 +4,7 @@ This section explains how to use  main tasks for **TEAM**:
 
 ### **User interface functionality**
   - On the top of home page, there are two information options about TEAM: **documentation** and **tutorial**.  
-  - From **Search** you can select **gene panel** and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from **Settings**.
+  - From **Search** you can select **gene panel** and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from **Show Panelsteam**.
   - On the bottom of the page, results are visualized in different spaces according to the kind of diagnosis (variants in the primary diagnosis, second diagnosis or other deleterious variants).
  
 ![team_functionalities](images/team_funcionalities.png)
@@ -12,10 +12,10 @@ This section explains how to use  main tasks for **TEAM**:
 ### TEAM Inputs:
 1. Standard **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file**. 
 2. **Gene panel**. Several options to get this input:
-   - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to differentiate diseases for a primary or secondary diagnosis.
+   - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to include one o more diseases  as primary diagnosis.
    - Also you can _import_ your specific panel and work with it from TEAM ([JSON format](http://www.json.org/) is used to save and import panel of genes).
 
-![team_settings1](images/team_settings1.png)
+![team_settings1](images/team_panel1.png)
 
 
 ####How to define a gene panel?
@@ -59,11 +59,11 @@ TEAM will show:
 
 **Primay diagnostic**:
 
-![panel_retinitis](images/panel_example1.png)
+![panel_retinitis](images/team_example1.png)
 
 **Deleterious variants**:
 
-![panel_retinitis](images/panel_example2.png)
+![panel_retinitis](images/team_example2.png)
 
 
 
