@@ -30,7 +30,7 @@ Once the panel is configured, the program collects from the databases all the kn
 
 #####More details about defining gene panel:#####
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
-After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible selecting variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/.
+After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
  
 ![team_panel2](images/team_panel2.png)
 
