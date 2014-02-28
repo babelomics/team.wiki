@@ -68,6 +68,9 @@ For selected diseases, the tool shows detailed information for each variant: chr
 
 ![team_outputs](images/team_outputs.png)
 
+![team_blank](images/team_blank.png)
+
+
 Clicking  drop down buttons, it is possible order this information for any of these variables and adding  information for new variables. 
 
 ![team_variables](images/team_variables.png)
