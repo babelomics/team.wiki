@@ -2,14 +2,14 @@ This section explains how to use  main tasks for **TEAM**:
 
 
 
-### **User interface functionality**
+### **A. User interface functionality**
   - On the top of home page, there are two information options about TEAM: **documentation** and **tutorial**.  
   - From **Search** you can select **gene panel** and upload **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)** file. It is possible to manage your own gene panel  from **Show Panels**.
   - On the bottom of the page, results are visualized in two different spaces: variants related to _diagnosis_ or _secondary findings_.
  
 ![team_functionalities](images/team_funcionalities.png)
 
-### TEAM Inputs:
+### B. TEAM Inputs:
 1. Standard **[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) file**. 
 2. **Gene panel**. Several options to get this input:
    - Users can _custom_ a gene panel selecting diseases and genes of interest. It is possible to include one o more diseases  as primary diagnosis.
@@ -27,14 +27,14 @@ Once the panel is configured, the program collects from the databases all the kn
 
 After defining a new gene panel, we can select it in **Search / Panel** (after reloading the tool page).
 
-### How does TEAM work?:
+### C. How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported. If not, TEAM uses the second list of alternative diagnostic mutations (if provided). In the case of a second negative result then TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 The program uses the conventional SHIFT, PolyPhen and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 
 
-### TEAM Outputs:
+### D. TEAM Outputs:
 For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)...   
 
 ![team_outputs](images/team_outputs.png)
@@ -44,7 +44,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ![team_variables](images/team_variables.png)
 
 
-### Examples
+###E. Examples
 We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ...
 
 To try these examples, you should  download  the folder **Example data**. After unzipping it, you can select one of these VCF files  and start the analysis: 
