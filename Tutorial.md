@@ -9,6 +9,7 @@ This section explains how to use  main tasks for **TEAM**:
  
 ![team_functionalities](images/team_funcionalities.png)
 
+![team_functionalities](images/team_blank.png)
 
 
 ### B. TEAM Inputs:
@@ -29,6 +30,7 @@ Once the panel is configured, the program collects from the databases all the kn
 
 After defining a new gene panel, we can select it in **Search / Panel** (after reloading the tool page).
 
+![team_functionalities](images/team_blank.png)
 
 ### C. How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported. If not, TEAM uses the second list of alternative diagnostic mutations (if provided). In the case of a second negative result then TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
@@ -36,6 +38,7 @@ When a VCF file is uploaded in the systems, TEAM searches first for known diagno
 The program uses the conventional SHIFT, PolyPhen and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 
+![team_functionalities](images/team_blank.png)
 
 ### D. TEAM Outputs:
 For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)...   
@@ -46,6 +49,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 
 ![team_variables](images/team_variables.png)
 
+![team_functionalities](images/team_blank.png)
 
 ###E. Examples
 We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ...
