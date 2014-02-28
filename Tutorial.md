@@ -45,10 +45,12 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ### Examples
 We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ...
 
-To try these examples, you can download VCF files (zip) from **Example data** and start the analysis: 
+To try these examples, you should  download  the folder **Example data**. After unzipping it, you can select one of these VCF files  and start the analysis: 
 
-1.  Upload a VCF file.
-2.  Select **Panel Retinitis Pigmentosa** from **Settings / Examples**. This panel includes genes of interest for this **Retinitis Pigmentosa**. We include this disease as primary diagnosis. Also it is possible to put other diseases as secondary diagnosis: **Usher syndrome**.
+1.  Upload a VCF file. For instance: **patient1_R.VCF**.
+2.  Select **Panel Retinitis Pigmentosa** from **Search**. This panel includes genes of interest for this **Retinitis Pigmentosa**. TEAM will show:
+    * known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected (**primary diagnostic**).
+    * other deleterious variants not associated to the disease (**deleterious variants**)
 3.  Run the analysis.
 
 ![panel_retinitis](images/panel_retinitis.png)
