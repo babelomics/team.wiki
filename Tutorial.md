@@ -27,7 +27,7 @@ The definition is based on disease terms obtained from different databases ([HGM
 
 Once the panel is configured, the program collects from the databases all the known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected. 
 
-From _Panels_ windows we can manage panels:
+From _Panels_ windows we can manage gene panel:
  
 ![team_panel1](images/team_panel1.png)
 
