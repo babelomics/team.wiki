@@ -69,14 +69,14 @@ To try these examples, you should  download  the folder **Example data**. After 
 3.  Run the analysis.
 
 TEAM will show:
-* **Primary diagnostic**: known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected.
-* **Deleterious variants**: other deleterious mutations with a different phenotype.
+* **Diagnostic**: known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected.
+* **Secondary findings**: all mutations related to genes of panel.
 
-**Primay diagnostic**:
+**Diagnostic**:
 
 ![team_example1](images/team_example1.png)
 
-**Deleterious variants**:
+**Secondary findings**:
 
 ![team_example2](images/team_example2.png)
 
