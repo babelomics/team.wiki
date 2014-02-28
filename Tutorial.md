@@ -52,9 +52,11 @@ To try these examples, you should  download  the folder **Example data**. After 
 3.  Run the analysis.
 
 TEAM will show:
-    * known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected (**primary diagnostic**).
-    * other deleterious variants not associated to the disease (**deleterious variants**)
-
-
+*  known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected (**primary diagnostic**).
+* other deleterious variants not associated to the disease (**deleterious variants**)
 
 ![panel_retinitis](images/panel_example1.png)
+
+![panel_retinitis](images/panel_example2.png)
+
+
