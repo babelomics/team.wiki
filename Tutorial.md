@@ -9,7 +9,7 @@ This section explains how to use  main tasks for **TEAM**:
  
 ![team_functionalities](images/team_funcionalities.png)
 
-![team_functionalities](images/team_blank.png)
+![team_blank](images/team_blank.png)
 
 
 ### B. TEAM Inputs:
@@ -18,7 +18,7 @@ This section explains how to use  main tasks for **TEAM**:
    - Users can _custom_ a gene panel selecting one or more diseases as primary diagnosis (automatically the panel will get genes associated to these diseases), other genes of interest and specific mutations. 
    - Also you can _import_ your specific panel and work with it from TEAM ([JSON format](http://www.json.org/) is used to save and import panel of genes).
 
-![team_settings1](images/team_panel1.png)
+![team_panel1](images/team_panel1.png)
 
 
 ####How to define a gene panel?
@@ -30,7 +30,7 @@ Once the panel is configured, the program collects from the databases all the kn
 
 After defining a new gene panel, we can select it in **Search / Panel** (after reloading the tool page).
 
-![team_functionalities](images/team_blank.png)
+![team_blank](images/team_blank.png)
 
 ### C. How does TEAM work?:
 When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in **Diagnostic**. In **Secondary findings**, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
@@ -38,7 +38,7 @@ When a VCF file is uploaded in the systems, TEAM searches first for known diagno
 The program uses the conventional SHIFT, PolyPhen and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 
-![team_functionalities](images/team_blank.png)
+![team_blank](images/team_blank.png)
 
 ### D. TEAM Outputs:
 For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)...   
@@ -49,7 +49,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 
 ![team_variables](images/team_variables.png)
 
-![team_functionalities](images/team_blank.png)
+![team_blank](images/team_blank.png)
 
 ###E. Examples
 We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ...
@@ -66,11 +66,11 @@ TEAM will show:
 
 **Primay diagnostic**:
 
-![panel_retinitis](images/team_example1.png)
+![team_example1](images/team_example1.png)
 
 **Deleterious variants**:
 
-![panel_retinitis](images/team_example2.png)
+![team_example2](images/team_example2.png)
 
 
 
