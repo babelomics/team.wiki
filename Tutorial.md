@@ -33,7 +33,7 @@ After defining a new gene panel, we can select it in **Search / Panel** (after r
 ![team_functionalities](images/team_blank.png)
 
 ### C. How does TEAM work?:
-When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported. If not, TEAM uses the second list of alternative diagnostic mutations (if provided). In the case of a second negative result then TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
+When a VCF file is uploaded in the systems, TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in **Diagnostic**. In **Secondary findings**, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 The program uses the conventional SHIFT, PolyPhen and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
