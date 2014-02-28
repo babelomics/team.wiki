@@ -55,9 +55,12 @@ TEAM will show:
 * **Primary diagnostic**: known diagnostic mutations available for the genes in the panel, corresponding to the disease terms selected.
 * **Deleterious variants**: other deleterious mutations with a different phenotype.
 
-**Primay diagnostic**:\
+**Primay diagnostic**:
+
 ![team_variables](images/team_variables.png)
-**Deleterious variants**:\
+
+**Deleterious variants**:
+
 ![team_variables](images/team_variables.png)
 
 
