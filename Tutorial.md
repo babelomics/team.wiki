@@ -32,7 +32,7 @@ Once the panel is configured, the program collects from the databases all the kn
 This example shows a gene panel named **LUNG CANCER**. We have selected several disease terms related to **lung**. 
 After dragging selected diseases to **Primary disease**, we will get a group of genes associated to these diseases. Optionally, we can add or remove genes. In this case, we would like to add **PPP2R1B**. Also, it is possible to select variants when setting pathogenicity thresholds: [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html),  [SIFT](http://sift.jcvi.org/).
  
-![team_panel2](images/team_panel2.png)
+![team_panel3](images/team_panel3.png)
 
 
 
@@ -59,6 +59,20 @@ Clicking  drop down buttons, it is possible order this information for any of th
 
 ![team_blank](images/team_blank.png)
 
+####Generating report:
+
+TEAM results can be sent to a HTML report by clicking **Generate report** button.
+
+After filling several fields we are obtaining the **final report**:
+
+![team_report1](images/team_report1.png)
+
+![team_report2](images/team_report2.png)
+
+![team_blank](images/team_blank.png)
+
+
+
 ###E. Examples
 We have prepared three  examples with eye diseases:  Retinitis, Usher syndrom ...
 
@@ -79,5 +93,4 @@ TEAM will show:
 **Secondary findings**:
 
 ![team_example2](images/team_example2.png)
-
 
