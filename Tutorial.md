@@ -59,12 +59,12 @@ TEAM will show:
 
 **Primay diagnostic**:
 
-![team_variables](images/team_variables.png)
+![panel_retinitis](images/panel_example1.png)
 
 **Deleterious variants**:
 
-![team_variables](images/team_variables.png)
-
-
-![panel_retinitis](images/panel_example1.png)
 ![panel_retinitis](images/panel_example2.png)
+
+
+
+
