@@ -119,6 +119,7 @@ TEAM will show:
 
 ![team_example2](images/team_example2.png)
 
+![team_blank](images/team_blank.png)
 
 ### Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
