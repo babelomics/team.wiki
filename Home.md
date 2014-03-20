@@ -30,3 +30,8 @@ In the [Tutorial](wiki/tutorial) you will learn how to use TEAM web application.
 * User interface functionality.
 * TEAM inputs and outputs.
 * Management gene panels.
+
+
+
+## Contact
+To report an error or suggestion, please contact us at: babelomics@cipf.es
