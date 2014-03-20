@@ -118,3 +118,7 @@ TEAM will show:
 **Secondary findings**:
 
 ![team_example2](images/team_example2.png)
+
+
+### Contact
+To report an error or suggestion, please contact us at: babelomics@cipf.es
