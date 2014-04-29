@@ -64,7 +64,7 @@ The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph
 ![team_blank](images/team_blank.png)
 
 ### D. TEAM Outputs:
-For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [PhastCons](http://compgen.bscb.cornell.edu/phast/phastCons-HOWTO.html)(multi-species conservation for deciding on potential pathogenicity of novel variants)...   
+For selected diseases, the tool shows detailed information for each variant: chromosomal location, [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), reference and alternate allele,   [consequence type] (http://www.ensembl.org/info/genome/variation/predicted_data.html), [OMIM description](http://www.omim.org/),  [HGVS cds,  HGVS protein](http://www.hgvs.org/mutnomen/recs.html), [SIFT](http://sift.jcvi.org/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [PhastCons](http://compgen.bscb.cornell.edu/phast/phastCons-HOWTO.html) (multi-species conservation for deciding on potential pathogenicity of novel variants)...   
 
 ![team_outputs](images/team_outputs.png)
 
