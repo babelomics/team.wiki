@@ -45,7 +45,7 @@ After dragging selected diseases to _Primary disease_, we will get a group of ge
 ![team_blank](images/team_blank.png)
 
 
-We can evaluate a selected group of genes or regions from a [BED file] (http://genome.ucsc.edu/FAQ/FAQformat.html#format1)  where we have to specify:
+We can evaluate a  group of genes or regions from a [BED file] (http://genome.ucsc.edu/FAQ/FAQformat.html#format1)  where we have to specify:
  - **chrom**. Name of chromosome (e.g. 1,2,3,...X,Y)
  - **chromStart**. The starting position of the feature in the chromosome. The first base in a chromosome is numbered 0.
  - **chromEnd**. The ending position of the feature in the chromosome. 
