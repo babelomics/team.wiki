@@ -50,13 +50,12 @@ We can evaluate a  group of genes or regions from a [BED file] (http://genome.uc
  - **chromEnd**. The ending position of the feature in the chromosome. 
 
 BED file example:
-<code bash>
+
 1	94471075	94471154
 
 2	96962859	182413259
 
 11	61723360	61723360
-</code>
 
 ![team_blank](images/team_blank.png)
 ####B.2. How to add mutations?
