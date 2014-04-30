@@ -49,14 +49,6 @@ We can evaluate a  group of genes or regions from a [BED file] (http://genome.uc
  - **chromStart**. The starting position of the feature in the chromosome. The first base in a chromosome is numbered 0.
  - **chromEnd**. The ending position of the feature in the chromosome. 
 
-BED file example:
-
-1	94471075	94471154
-
-2	96962859	182413259
-
-11	61723360	61723360
-
 ![team_blank](images/team_blank.png)
 ####B.2. How to add mutations?
 After clicking _Add mutation_ button, it appears [GenomeMaps] (http://genomemaps.org/). From this genome browser we can put the genomic position of the mutation to verify it. Other option is  searching the gene of interest to find the mutation.  We have to put a name of disease for this mutation and _Add mutation_. 
