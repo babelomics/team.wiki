@@ -44,12 +44,12 @@ After dragging selected diseases to _Primary disease_, we will get a group of ge
 
 ![team_blank](images/team_blank.png)
 
-
 We can evaluate a  group of genes or regions from a [BED file] (http://genome.ucsc.edu/FAQ/FAQformat.html#format1)  where we have to specify:
  - **chrom**. Name of chromosome (e.g. 1,2,3,...X,Y)
  - **chromStart**. The starting position of the feature in the chromosome. The first base in a chromosome is numbered 0.
  - **chromEnd**. The ending position of the feature in the chromosome. 
 
+![team_blank](images/team_blank.png)
 ####B.2. How to add mutations?
 After clicking _Add mutation_ button, it appears [GenomeMaps] (http://genomemaps.org/). From this genome browser we can put the genomic position of the mutation to verify it. Other option is  searching the gene of interest to find the mutation.  We have to put a name of disease for this mutation and _Add mutation_. 
 
@@ -74,10 +74,14 @@ For selected diseases, the tool shows detailed information for each variant: chr
 
 ![team_outputs](images/team_outputs.png)
 
+
+Selecting a specific variant, you can visualize its **variant effects**. 
+
+![team_variables](images/consequence.png)
+
 ![team_blank](images/team_blank.png)
 
-
-Clicking  drop down buttons, it is possible order this information for any of these variables and adding  information for new variables:
+Clicking  drop down buttons, it is possible **order this information for any of these variables** and adding  information for new variables:
 
 ![team_variables](images/team_variables.png)
 
