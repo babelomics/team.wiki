@@ -74,8 +74,9 @@ For selected diseases, the tool shows detailed information for each variant: chr
 
 ![team_outputs](images/team_outputs.png)
 
+![team_blank](images/team_blank.png)
 
-Selecting a specific variant, you can visualize its **variant effects**. 
+Selecting a specific variant, you can visualize its **variant effects**: 
 
 ![team_variables](images/consequence.png)
 
