@@ -132,5 +132,12 @@ TEAM will show:
 
 ![team_blank](images/team_blank.png)
 
+
+
+### Citation
+
+[_A web tool for the design and management of panels of genes for targeted enrichment and massive sequencing for clinical applications._  Alejandro Aleman; Francisco Garcia-Garcia; Ignacio Medina; Ignacio Medina; Joaquin Dopazo. Nucl. Acids Res. (1 July 2014) 42 (W1): W83-W87.
+doi: 10.1093/nar/gku472](http://nar.oxfordjournals.org/cgi/pmidlookup?view=long&pmid=24861626)
+
 ### Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
