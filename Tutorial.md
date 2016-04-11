@@ -14,9 +14,19 @@ From _My Data_ or from _My Samples_ you can:
 From _Panels_ or from _Run Diagnosis_ (step2) you can create a _New Panel_.
 For create a _New Panel_ you must follow the next steps:
 - Add Diseases:
+
+![team_home](images/team_newpanel_diseases.png)
+
 - Select Genes:
+
+![team_home](images/team_newpanel_genes.png)
+
 - Select Mutations:
+
+![team_home](images/team_newpanel_mutations.png)
+
 - Save the Panel.
+![team_home](images/team_newpanel_save.png)
 
 ### **C. Run Diagnosis**
 - Choose one or more Samples in _Ready_ status.
