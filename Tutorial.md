@@ -23,6 +23,7 @@ For create a _New Panel_ you must follow the next steps:
 
 ![team_home](images/team_newpanel_mutations.png)
 - Save the Panel.
+
 ![team_home](images/team_newpanel_save.png)
 
 ### **C. Run Diagnosis**
