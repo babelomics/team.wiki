@@ -1,1 +1,2 @@
 [[OldTutorial]]
+[Tutorial](oldtutorial)
