@@ -1,1 +1,1 @@
-[Old Tutorial](wiki/OldTutorial)
+[Old Tutorial](wiki/home)
