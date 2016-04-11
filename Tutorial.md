@@ -9,6 +9,12 @@ From _My Data_ or from _My Samples_ you can:
 - Upload Files that contains one or more samples
 
 ### **B. Creating Panels**
+From _Panels_ or from _Run Diagnosis_ (step2) you can create a _New Panel_.
+For create a _New Panel_ you must follow the next steps:
+- Add Diseases:
+- Select Genes:
+- Select Mutations:
+- Save the Panel.
 
 ### **C. Run Diagnosis**
 
