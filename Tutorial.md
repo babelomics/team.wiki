@@ -17,5 +17,14 @@ For create a _New Panel_ you must follow the next steps:
 - Save the Panel.
 
 ### **C. Run Diagnosis**
+- Choose one or more Samples in _Ready_ status.
+- Choose a Panel.
+- Launch Job.
 
-### **D. View result, Diagnostics**
+### **D. View result**
+From _Diagnostic_ you can view the result of the job. 
+There are diferents tabs with diferent information about the selected job:
+- Overview
+- Diagnostic
+- Secondary Findings
+- Report
