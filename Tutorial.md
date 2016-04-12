@@ -64,12 +64,12 @@ TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagn
 There are diferents tabs with diferent information about the selected job: (You can select the Job clicking it)
 - Overview:
 
-![team_result_overview](images/new/team__result_overview.png)
+![team_result_overview](images/new/team_result_overview.png)
 - Diagnostic:
 
-![team_result_diagnostic](images/new/team__result_diagnostic.png)
+![team_result_diagnostic](images/new/team_result_diagnostic.png)
 - Secondary Findings:
-![team_result_secondary](images/new/team__result_secondary.png)
+![team_result_secondary](images/new/team_result_secondary.png)
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
   - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
   - **Region**. Several possibilities to define a region:
@@ -82,4 +82,4 @@ There are several filters to define the best strategy of variant selection. It i
   - The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 - Report: In this option you can select the information that you want with the left menu. TEAM report can be sent to a HTML report by clicking _Export to PDF/print_ button with selected information.
-![team_result_report](images/new/team__result_report.png)
+![team_result_report](images/new/team_result_report.png)
