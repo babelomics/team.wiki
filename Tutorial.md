@@ -1,32 +1,63 @@
 Go to [[OldTutorial]]
 
 This section explains how to use  main tasks for **TEAM**:
+ - On the right top of home page, there are two buttons _Login_ and _Sing up_, and a help option that contains: _documentation_ and _tutorial_.
+
+![team_login](images/team_login.png)
+
+ - After logging in, other options can be visualized on the top of main page.
 
 ![team_home](images/team_home.png)
+
+ - To create a new account in TEAM, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields.
+It is free. Once your account is created you can log in into a private session. All the jobs you run and all the panels you create will be saved there and will appear in the next session.
+
+ - We'll see the different functionalities of the tool.
 
 ### **A. Loading Samples**
 From _My Data_ or from _My Samples_ you can:
 - Create a Project
 - Create a Study
-- Upload Files that contains one or more samples
+- Upload Files:
+The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 
 ### **B. Creating Panels**
-From _Panels_ or from _Run Diagnosis_ (step2) you can create a _New Panel_.
-For create a _New Panel_ you must follow the next steps:
+After uploading VCF file, you can create a _New Panel_ from _Panels_ or from _Run Diagnosis_ (step2) .
+To create a _New Panel_ you must follow the next steps:
 - Add Diseases:
+
+![team_newpanel_diseases](images/team_newpanel_diseases.png)
 - Select Genes:
+
+![team_newpanel_genes](images/team_newpanel_genes.png)
 - Select Mutations:
+
+![team_newpanel_mutations](images/team_newpanel_mutations.png)
 - Save the Panel.
+
+![team_newpanel_save](images/team_newpanel_save.png)
 
 ### **C. Run Diagnosis**
 - Choose one or more Samples in _Ready_ status.
 - Choose a Panel.
-- Launch Job.
+- Job information and Run.
 
 ### **D. View result**
 From _Diagnostic_ you can view the result of the job. 
 There are diferents tabs with diferent information about the selected job:
-- Overview
-- Diagnostic
-- Secondary Findings
-- Report
+- Overview:
+
+- Diagnostic:
+
+- Secondary Findings:
+There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
+  - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
+  - **Region**. Several possibilities to define a region:
+    - _Only one chromosomal region_: 1:1-10000000  
+    - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
+    - _Some chromosomes_(separated by comma): 4,5,8 
+  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma) 
+  - [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
+  - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
+
+- Report:
