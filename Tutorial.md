@@ -1,8 +1,15 @@
 Go to [[OldTutorial]]
 
 This section explains how to use  main tasks for **TEAM**:
+ - On the right top of home page, there are two buttons _Login_ and _Sing up_, and a help option that contains: _documentation_ and _tutorial_.
+
+![team_home](images/team_login.png)
+
+After logging in, other options can be visualized on the top of main page.
 
 ![team_home](images/team_home.png)
+
+We'll see the different functionalities of the tool.
 
 ### **A. Loading Samples**
 From _My Data_ or from _My Samples_ you can:
