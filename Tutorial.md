@@ -62,7 +62,7 @@ From _Diagnostic_ you can view the list of the launched jobs.
 TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in _Diagnostic_. In _Secondary findings_, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 There are diferents tabs with diferent information about the selected job: (You can select the Job clicking it)
-- Overview:
+- Overview: You can view interesting graphs and download diagnostic and secondary findings files in CSV format.
 
 ![team_result_overview](images/new/team_result_overview.png)
 - Diagnostic:
