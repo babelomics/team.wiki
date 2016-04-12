@@ -3,11 +3,11 @@ Go to [[OldTutorial]]
 This section explains how to use  main tasks for **TEAM**:
  - On the right top of home page, there are two buttons _Login_ and _Sing up_, and a help option that contains: _documentation_ and _tutorial_.
 
-![team_login](images/team_login.png)
+![team_login](images/new/team_login.png)
 
  - After logging in, other options can be visualized on the top of main page.
 
-![team_home](images/team_home.png)
+![team_home](images/new/team_home.png)
 
  - To create a new account in TEAM, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields.
 It is free. Once your account is created you can log in into a private session. All the jobs you run and all the panels you create will be saved there and will appear in the next session.
@@ -20,24 +20,28 @@ From _My Data_ or from _My Samples_ you can:
 - Create a Study
 - Upload Files:
 The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
+![team_upload](images/new/team_upload.png)
 
 ### **B. Creating Panels**
-After uploading VCF file, you can create a _New Panel_ from _Panels_ or from _Run Diagnosis_ (step2) .
+After upload VCF file, you can create a _New Panel_ from _Panels_ or from _Run Diagnosis_ (step2) .
+![team_newpanel](images/team_newpanel.png)
 To create a _New Panel_ you must follow the next steps:
 - Add Diseases:
-
-![team_newpanel_diseases](images/team_newpanel_diseases.png)
-- Select Genes:
-
-![team_newpanel_genes](images/team_newpanel_genes.png)
-- Select Mutations:
-
-![team_newpanel_mutations](images/team_newpanel_mutations.png)
+![team_newpanel_diseases](images/new/team_newpanel_diseases.png)
+![team_newpanel_diseases](images/new/team_newpanel_diseases_loading.png)
+![team_newpanel_diseases](images/new/team_newpanel_diseases_added.png)
+- Select Genes: you can see the associated genes with the selected disease in the previous step. Also, you can add more genes using the options in left.
+![team_newpanel_genes](images/new/team_newpanel_genes_added.png)
+- Select Mutations: you can see the associated mutations with the selected disease in the first step. Also, you can add more mutations using the options in left.
+![team_newpanel_mutations](images/new/team_newpanel_mutations_added.png)
 - Save the Panel.
+![team_newpanel_save](images/new/team_newpanel_save.png)
 
-![team_newpanel_save](images/team_newpanel_save.png)
+Now, you can see the panel in _Panels_ window: in this option you can _edit_ the panel, _archive_ the panel, view the panel content in _Panel Preview_ or create an other _New Panel_.
+![team_panels](images/new/team_panels.png)
 
 ### **C. Run Diagnosis**
+After the VCF file previously uploaded is in READY status and after create a Panel, is the moment to Run a Diagnosis following the next steps:
 - Choose one or more Samples in _Ready_ status.
 - Choose a Panel.
 - Job information and Run.
