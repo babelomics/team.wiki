@@ -21,10 +21,11 @@ From _My Data_ or from _My Samples_ you can:
 - Upload Files:
 The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 ![team_upload](images/new/team_upload.png)
+![team_upload](images/new/team_indexing.png)
 
 ### **B. Creating Panels**
 After upload VCF file, you can create a _New Panel_ from _Panels_ or from _Run Diagnosis_ (step2) .
-![team_newpanel](images/team_newpanel.png)
+![team_newpanel](images/new/team_newpanel.png)
 To create a _New Panel_ you must follow the next steps:
 - Add Diseases:
 ![team_newpanel_diseases](images/new/team_newpanel_diseases.png)
@@ -43,11 +44,18 @@ Now, you can see the panel in _Panels_ window: in this option you can _edit_ the
 ### **C. Run Diagnosis**
 After the VCF file previously uploaded is in READY status and after create a Panel, is the moment to Run a Diagnosis following the next steps:
 - Choose one or more Samples in _Ready_ status.
+![team_run_samples](images/new/team_run_samples.png)
 - Choose a Panel.
+![team_run_panel](images/new/team_run_panel.png)
 - Job information and Run.
+![team_run_run](images/new/team_run_run.png)
 
 ### **D. View result**
-From _Diagnostic_ you can view the result of the job. 
+From _Diagnostic_ you can view the list of the launched jobs. 
+![team_diagnostics](images/new/team_diagnostics.png)
+TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in _Diagnostic_. In _Secondary findings_, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
+
+The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 There are diferents tabs with diferent information about the selected job:
 - Overview:
 
@@ -64,4 +72,4 @@ There are several filters to define the best strategy of variant selection. It i
   - [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
   - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
 
-- Report:
+- Report: In this option you can select the information that you want with the left menu. TEAM report can be sent to a HTML report by clicking _Export to PDF/print_ button with selected information.
