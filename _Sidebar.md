@@ -1,3 +1,3 @@
 * [[Tutorial]]
-* [[OldTutorial]]
+* See also the [[OldTutorial]]
 
