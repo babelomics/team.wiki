@@ -1,0 +1,1 @@
+There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time.
