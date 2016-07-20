@@ -32,51 +32,63 @@ After upload VCF file, you can create a **New Panel** from _Panels_ or from _Run
 
 ![team_newpanel](images/new/team_newpanel.png)
 
-To create a _New Panel_ you must follow the next steps:
-- Add Diseases:
+You can add _diseases_, _genes_ and _mutations_ in the panel. 
+
+- **Add Diseases**: You can select one or more diseases using the table on the left, searching by name or by database. When a disease is added, genes and mutations associated to selected disease are added too to the panel.
+
 ![team_newpanel_diseases](images/new/team_newpanel_diseases.png)
-![team_newpanel_diseases](images/new/team_newpanel_diseases_loading.png)
-![team_newpanel_diseases](images/new/team_newpanel_diseases_added.png)
-- Select Genes: you can see the associated genes with the selected disease in the previous step. Also, you can add more genes using the options in left.
 
-![team_newpanel_genes](images/new/team_newpanel_genes_added.png)
-- Select Mutations: you can see the associated mutations with the selected disease in the first step. Also, you can add more mutations using the options in left.
+- **Select Genes**: you can see the associated genes with the selected disease in the previous step. Also, you can add more genes using the options in left.
 
-![team_newpanel_mutations](images/new/team_newpanel_mutations_added.png)
+![team_newpanel_genes](images/new/team_newpanel_genes.png)
+
+- **Select Mutations**: you can see the associated mutations with the selected disease in the first step. Also, you can add more mutations using the options in left.
+
+![team_newpanel_mutations](images/new/team_newpanel_mutations.png)
+
 - Save the Panel.
 
 ![team_newpanel_save](images/new/team_newpanel_save.png)
 
 Now, you can see the panel in _Panels_ window: in this option you can _edit_ the panel, _archive_ the panel, view the panel content in _Panel Preview_ or create an other _New Panel_.
+
 ![team_panels](images/new/team_panels.png)
 
 ### **C. Run Diagnosis**
-After the VCF file previously uploaded is in READY status and after create a Panel, is the moment to Run a Diagnosis following the next steps:
-- Choose one or more Samples in _Ready_ status.
+After the VCF file previously uploaded is in READY status and has a suspicious diagnosis, and after create a Panel, is the moment to Run a Diagnosis following the next steps:
+- Choose one or more Samples in _Ready_ status and with a suspicious diagnosis added.
 
 ![team_run_samples](images/new/team_run_samples.png)
+
 - Choose a Panel.
 
 ![team_run_panel](images/new/team_run_panel.png)
+
 - Job information and Run.
 
 ![team_run_run](images/new/team_run_run.png)
+
 
 ### **D. View result**
 From _Diagnostic_ you can view the list of the launched jobs.
 
 ![team_diagnostics](images/new/team_diagnostics.png)
+
 TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in _Diagnostic_. In _Secondary findings_, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 There are diferents tabs with diferent information about the selected job: (You can select the Job clicking it)
 - Overview: You can view interesting graphs and download diagnostic and secondary findings files in CSV format.
 
 ![team_result_overview](images/new/team_result_overview.png)
+
 - Diagnostic:
 
 ![team_result_diagnostic](images/new/team_result_diagnostic.png)
+
 - Secondary Findings:
+
 ![team_result_secondary](images/new/team_result_secondary.png)
+
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
   - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
   - **Region**. Several possibilities to define a region:
@@ -89,4 +101,5 @@ There are several filters to define the best strategy of variant selection. It i
   - The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 - Report: In this option you can select the information that you want with the left menu. TEAM report can be sent to a HTML report by clicking _Export to PDF/print_ button with selected information.
+
 ![team_result_report](images/new/team_result_report.png)
