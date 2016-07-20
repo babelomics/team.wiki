@@ -34,9 +34,9 @@ After upload VCF file, you can create a **New Panel** from _Panels_ or from _Run
 
 ![team_newpanel](images/new/team_newpanel.png)
 
-You can add _diseases_, _genes_ and _mutations_ in the panel. 
+You can add _diseases_, _genes_ and _mutations_ in the panel. A panel with _genes_ can diagnose variants categorized in  _Secondary Findings_ and a panel with _mutations_ can diagnose _Diagnostic variants_. You can include genes and mutations in the same panel for obtain both categories of variants.
 
-- **Add Diseases**: You can select one or more diseases using the table on the left, searching by name or by database. When a disease is added, genes and mutations associated to selected disease are added too to the panel.
+- **Add Diseases**: You can select one or more diseases using the table on the left, searching by name or by database and click in _Add_ button. When a disease is added, genes and mutations associated to selected disease are added too to the panel.
 
 ![team_newpanel_diseases](images/new/team_newpanel_diseases.png)
 
