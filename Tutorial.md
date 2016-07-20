@@ -104,7 +104,7 @@ _Static filters_ are predefined. They include differents params (sift, polyphen,
  
 ![team_static_filters](images/new/team_static_filters.png)
 
-_Custom filters_. There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time and use _Search_ button to filter variants. 
+_Custom filters_. There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time and use _Search_ button to filter variants. For more information about filters view [Filters] (wiki/filters).
 
 ![team_custom_filters](images/new/team_custom_filters.png)
 
