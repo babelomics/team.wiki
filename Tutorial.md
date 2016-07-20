@@ -19,6 +19,7 @@ From _My Data_ or from _My Samples_ you can:
 The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 
 ![team_upload](images/new/team_upload.png)
+
 ![team_indexing](images/new/team_indexing.png)
 
 When the file is in READY status, you can **Add** a _suspected diagnosis_. This is mandatory and you can't use a sample for a job without a suspected diagnosis.
@@ -27,9 +28,10 @@ When the file is in READY status, you can **Add** a _suspected diagnosis_. This 
 
 
 ### **B. Creating Panels**
-After upload VCF file, you can create a _New Panel_ from _Panels_ or from _Run Diagnosis_ (step2).
+After upload VCF file, you can create a **New Panel** from _Panels_ or from _Run Diagnosis_ (step2).
 
 ![team_newpanel](images/new/team_newpanel.png)
+
 To create a _New Panel_ you must follow the next steps:
 - Add Diseases:
 ![team_newpanel_diseases](images/new/team_newpanel_diseases.png)
