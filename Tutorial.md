@@ -85,15 +85,18 @@ There are diferents tabs with diferent information about the selected job: (You 
 
 ![team_result_overview](images/new/team_result_overview2.png)
 
+
 - **Diagnostic**:
 
 ![team_result_diagnostic](images/new/team_result_diagnostic.png)
+
 
 - **Secondary Findings**:
 
 ![team_result_secondary](images/new/team_result_secondary.png)
 
 ![team_result_secondary](images/new/team_result_secondary2.png)
+
 
 The tool has two types of filters for priorization: _Static filters_ and _Custom filters_
 
@@ -109,16 +112,6 @@ Also, you can choose a filter used previously, selecting it by the _Filters Hist
 
 ![team_filters_history](images/new/team_filters_history.png)
 
-
-  - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
-  - **Region**. Several possibilities to define a region:
-    - _Only one chromosomal region_: 1:1-10000000  
-    - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
-    - _Some chromosomes_(separated by comma): 4,5,8 
-  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma) 
-  - [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
-  - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
-  - The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
 - **Report**: In this tab you can choose the information that you want to show in your _Team report_ using the left menu. TEAM report can be sent to a HTML report by clicking **Export to PDF/print** button with selected information. 
 Before that, you must include the _Patient data_ information and _Editable conslusions_ and click in **Save Report** for consult the saved data again. 
