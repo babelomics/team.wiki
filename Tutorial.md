@@ -95,7 +95,21 @@ There are diferents tabs with diferent information about the selected job: (You 
 
 ![team_result_secondary](images/new/team_result_secondary2.png)
 
-There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
+The tool has two types of filters for priorization: _Static filters_ and _Custom filters_
+
+- _Static filters_ are predefined. They include differents params (sift, polyphen,phastcons,pylop and cadd) for categorize Secondary findings variants in four levels: Most likely pathogenic, Potentially pathogenic, Unkown significance and Likely benign.
+ 
+![team_static_filters](images/new/team_static_filters.png)
+
+- _Custom filters_. There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time and use _Search_ button to filter variants. 
+
+![team_custom_filters](images/new/team_custom_filters.png)
+
+Also, you can choose a filter used previously, selecting it by the _Filters History_. 
+
+![team_filters_history](images/new/team_filters_history.png)
+
+
   - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
   - **Region**. Several possibilities to define a region:
     - _Only one chromosomal region_: 1:1-10000000  
