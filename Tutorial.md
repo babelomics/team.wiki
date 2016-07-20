@@ -86,25 +86,25 @@ There are diferents tabs with diferent information about the selected job: (You 
 ![team_result_overview](images/new/team_result_overview2.png)
 
 
-+ Diagnostic:
++ Diagnostic: In this tab you can find the _Diagnostic Variants_. These are the variants that appear in our sample and in the list of mutations of our panel. 
 
 ![team_result_diagnostic](images/new/team_result_diagnostic.png)
 
 
-+ Secondary Findings:
++ Secondary Findings: In this tab you can find the _Secondary Variants_. These are the variants that are within the regions of our panel.
 
 ![team_result_secondary](images/new/team_result_secondary.png)
 
 ![team_result_secondary](images/new/team_result_secondary2.png)
 
 
-The tool has two types of filters for priorization: _Static filters_ and _Custom filters_
+The tool has two types of filters for priorization of secondary variants: _Static filters_ and _Custom filters_
 
-   - _Static filters_ are predefined. They include differents params (sift, polyphen,phastcons,pylop and cadd) for categorize Secondary findings variants in four levels: Most likely pathogenic, Potentially pathogenic, Unkown significance and Likely benign.
+_Static filters_ are predefined. They include differents params (sift, polyphen,phastcons,pylop and cadd) for categorize Secondary findings variants in four levels: Most likely pathogenic, Potentially pathogenic, Unkown significance and Likely benign.
  
 ![team_static_filters](images/new/team_static_filters.png)
 
-   - _Custom filters_. There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time and use _Search_ button to filter variants. 
+_Custom filters_. There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time and use _Search_ button to filter variants. 
 
 ![team_custom_filters](images/new/team_custom_filters.png)
 
