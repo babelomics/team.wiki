@@ -79,17 +79,21 @@ From _Diagnostic_ you can view the list of the launched jobs.
 TEAM searches first for known diagnostic mutation(s). If a hit is found, a diagnostic variant is reported in _Diagnostic_. In _Secondary findings_, TEAM reports all the variants of uncertain effect, with a possible deleterious or pathologic effects found in the genes of the panel.
 
 There are diferents tabs with diferent information about the selected job: (You can select the Job clicking it)
-- Overview: You can view interesting graphs and download diagnostic and secondary findings files in CSV format.
+- **Overview**: You can view interesting graphs and download diagnostic and secondary findings files in CSV format.
 
 ![team_result_overview](images/new/team_result_overview.png)
 
-- Diagnostic:
+![team_result_overview](images/new/team_result_overview2.png)
+
+- **Diagnostic**:
 
 ![team_result_diagnostic](images/new/team_result_diagnostic.png)
 
-- Secondary Findings:
+- **Secondary Findings**:
 
 ![team_result_secondary](images/new/team_result_secondary.png)
+
+![team_result_secondary](images/new/team_result_secondary2.png)
 
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
   - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
@@ -102,6 +106,18 @@ There are several filters to define the best strategy of variant selection. It i
   - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
   - The program uses the conventional [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), and conservation indexes to set pathogenicity thresholds, which can be modified by the user if needed. 
 
-- Report: In this option you can select the information that you want with the left menu. TEAM report can be sent to a HTML report by clicking _Export to PDF/print_ button with selected information.
+- **Report**: In this tab you can choose the information that you want to show in your _Team report_ using the left menu. TEAM report can be sent to a HTML report by clicking **Export to PDF/print** button with selected information. 
+Before that, you must include the _Patient data_ information and _Editable conslusions_ and click in **Save Report** for consult the saved data again. 
+The following data are mandatory:
+
+- Patient ID
+- Instrument
+- Analyzed by
+- Sample Origin: Only if it is known.
+- Patient Diagnosis: selecting this disease from a list of phenotypes that will be loading as you type.
 
 ![team_result_report](images/new/team_result_report.png)
+
+
+### **Contact**
+To report an error or suggestion, please contact us at: babelomics@cipf.es
