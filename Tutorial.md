@@ -108,7 +108,7 @@ _Custom filters_. There are several filters to define the best strategy of varia
 
 ![team_custom_filters](images/new/team_custom_filters.png)
 
-Also, you can choose a filter used previously, selecting it by the _Filters History_. 
+Also, you can choose a filter used previously, selecting it in the _Filters History_. 
 
 ![team_filters_history](images/new/team_filters_history.png)
 
