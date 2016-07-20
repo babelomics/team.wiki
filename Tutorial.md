@@ -4,9 +4,11 @@ This section explains how to use  main tasks for **TEAM**:
  - On the right top of home page, there are two buttons _Login_ and _Sign up_, and a help option that contains: _documentation_ and _tutorial_.
 
 ![team_login](images/new/team_login.png)
+
  - After logging in, other options can be visualized on the top of main page.
 
 ![team_home](images/new/team_home.png)
+
  - To create a new account in TEAM, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields.
 It is free. Once your account is created you can log in into a private session. All the jobs you run and all the panels you create will be saved there and will appear in the next session.
  - We'll see the different functionalities of the tool.
