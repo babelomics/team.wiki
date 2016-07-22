@@ -22,6 +22,8 @@ The input is a **VCF file**: **individual VCF** file for only one sample or **mu
 
 ![team_upload](images/new/team_upload.png)
 
+You must click in _Upload_ button and a new window will open. You can choose a VCF file and wait to finish the validation. If there is no _errors_ in your file,then you can click in _Upload_ and the VCF will load and begin automatic indexing. If there are one or more _errors_ can not load the file, you must correct the errors shown in _errors_ tab. If there is more than hundred errors, validation is stopped automatically. There is also a _stop_ button and a _revalidate_ button.
+
 ![team_indexing](images/new/team_indexing.png)
 
 When the file is in READY status, you can **Add** a _suspected diagnosis_. This is mandatory and you can't use a sample for a job without a suspected diagnosis.
