@@ -34,8 +34,14 @@ There are several filters to define the best strategy of variant selection. It i
 ![scores](images/new/filters/scores.png)
 
  - **Conservation**: Set pathogenicity thresholds.
-+ PhastCons is a program for identifying evolutionarily conserved elements in a multiple alignment, given a phylogenetic tree.
-+ PhyloP scores measure evolutionary conservation at individual alignment sites
++ PhastCons is a program for identifying evolutionarily conserved elements in a multiple alignment, given a phylogenetic tree. PhastCons essentially does three things:
+       - It produces base-by-base conservation scores (as displayed in the conservation tracks in the UCSC browser)
+       - It produces predictions of discrete conserved elements (as displayed in the "most conserved" tracks in the browser)
+       - It estimates free parameters.
++ PhyloP scores measure evolutionary conservation at individual alignment sites.The scores are interpreted as follows compared to the evolution expected
+under neutral drift:
+       - _Positive scores_: Measure conservation, which is slower evolution than expected, at sites that are predicted to be conserved.
+       - _Negative scores_: Measure acceleration, which is faster evolution than expected, at sites that are predicted to be fast-evolving.
 
 ![conservation](images/new/filters/conservation.png)
 
