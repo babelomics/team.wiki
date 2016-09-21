@@ -1,6 +1,6 @@
 This section explains how to use  main tasks for **TEAM**:
 
-
+[TEAM](http://team.babelomics.org/)
 
 ### **A. User interface functionality**
   - On the top of home page, there are two information options about TEAM: _documentation_ and _tutorial_.  
