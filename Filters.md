@@ -28,7 +28,7 @@ There are several filters to define the best strategy of variant selection. It i
 
  - **Protein substitution scores**:
 + [SIFT](http://sift.jcvi.org/)
-+ [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)
++ [PolyPhen](http://genetics.bwh.harvard.edu/pph2/index.shtml)
 + [CADD](http://cadd.gs.washington.edu/)
 
 ![scores](images/new/filters/scores.png)
