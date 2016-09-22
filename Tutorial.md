@@ -91,12 +91,12 @@ There are diferents tabs with diferent information about the selected job: (You 
 ![team_result_overview](images/new/team_result_overview2.png)
 
 
-+ Diagnostic: In this tab you can find the _Diagnostic Variants_. These are the variants that appear in our sample and in the list of mutations of our panel. 
++ Diagnostic: In this tab you can find the _Diagnostic Variants_. These are the variants in our sample that are within the regions and appear in the list of mutations of our panel.
 
 ![team_result_diagnostic](images/new/team_result_diagnostic.png)
 
 
-+ Secondary Findings: In this tab you can find the _Secondary Variants_. These are the variants that are within the regions of our panel.
++ Secondary Findings: In this tab you can find the _Secondary Variants_. These are the variants that are within the regions of our panel, but not in the list of mutations.
 
 ![team_result_secondary](images/new/team_result_secondary.png)
 
