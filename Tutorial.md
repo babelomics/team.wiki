@@ -2,7 +2,7 @@ TEAM (Targeted Enrichment Analysis and Management) is an open web-based tool for
 
 This section explains how to use  main tasks for **TEAM**:
 
-[TEAM](http://team.babelomics.org/beta/)
+[TEAM](http://team.babelomics.org/)
 
  - On the right top of home page, there are two buttons _Login_ and _Sign up_, and a help option that contains: _documentation_ and _tutorial_.
 
